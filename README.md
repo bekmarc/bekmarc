@@ -1,18 +1,16 @@
-Hi there 👋, It's Marco Koumana BEKOUTARE,
+Hi 👋, I'm Marco, a fullstack engineer from Togo.
 
-I'm a fullstack Engineer.<br/> 
-I like to use React, Angular and NextJS for web projects,<br/>
-and React Native for mobile projects. For backend i use NestJs. For design i use figma and adobe suite.<br/>
-I love web accessibility and design ui/ux.<br/>
+I care about web accessibility and UI/UX design.
 
-What i'm up to:<br/>
-🌱 Always learning<br/>
-💬 Ask me about Angular,React, NextJS, NestJS, TypeScript and JavaScript<br/>
-📫 How to reach me: Email, Twitter and Linkedin<br/>
+### What I made
 
-Languages:
-- TypeScript<br/>
-- React Native<br/>
-- React & NextJS<br/>
-- NestJS<br/>
-- Angular<br/>
+**[Souffler](https://github.com/bekmarc/souffler)**: voice messages for React. Hold to talk, slide to cancel, listen, send.
+[Try it](https://bekmarc.github.io/souffler/)
+
+### What I use
+
+React, Next.js, Angular, React Native, NestJS, TypeScript, Figma
+
+### Find me
+
+[X](https://x.com/leMpoussin) · [Figma](https://www.figma.com/@popnpoussin)
